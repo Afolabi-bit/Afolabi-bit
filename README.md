@@ -29,7 +29,6 @@ I'm passionate about turning ideas into products, learning how systems work behi
 ### Backend
 
 ![Go](https://img.shields.io/badge/Go-000?style=for-the-badge&logo=go)
-![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js)
 
 ### Tools
 
